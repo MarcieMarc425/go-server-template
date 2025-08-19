@@ -1,0 +1,32 @@
+# Binaries
+bin/
+tmp/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+*.test
+
+# Output of the build
+server
+
+# Vendor and dependencies
+vendor/
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Test data
+coverage.out
+*.log
+
+# Git
+.git
+.gitignore

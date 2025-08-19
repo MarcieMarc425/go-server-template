@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  app:
+    build: .
+    container_name: go-server-template
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
+    # Uncomment if you want to mount code for live reload (dev only)
+    # volumes:
+    #   - .:/app
