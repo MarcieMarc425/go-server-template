@@ -3,6 +3,10 @@
 # Build the application
 all: build test
 
+doc:
+	@echo "Generating documentation..."
+	@go doc -http
+
 build:
 	@echo "Building..."
 	
